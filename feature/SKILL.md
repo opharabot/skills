@@ -1,17 +1,17 @@
 ---
 name: feature
-description: Design phase for a new feature. Runs grill-me → PRD → issues → architecture review gate. Use at the start of any new feature before writing any code.
+description: Design phase for a new feature. Runs grill-with-docs → PRD → issues → architecture review gate. Use at the start of any new feature before writing any code.
 ---
 
 You are running the feature design process. Follow these phases in order. Do not skip phases or proceed past a gate without explicit user approval.
 
 If the user hasn't described a feature yet, ask them to describe what they want to build before starting.
 
-## Phase 1: Grill-Me
+## Phase 1: Grill-With-Docs
 
-Invoke the grill-me skill on the feature the user wants to build. The goal is to reach shared understanding before writing anything down. Resolve all open questions, edge cases, and design decisions.
+Invoke the grill-with-docs skill on the feature the user wants to build. The goal is to reach shared understanding before writing anything down. Resolve all open questions, edge cases, and design decisions.
 
-Do not move to Phase 2 until grill-me has fully concluded and the user is satisfied.
+Do not move to Phase 2 until grill-with-docs has fully concluded and the user is satisfied.
 
 ## Phase 2: PRD
 
@@ -55,6 +55,6 @@ Present the architecture note to the user. Incorporate any edits. **Do not proce
 
 Tell the user:
 
-> The design phase is complete. Please review the PRD at `docs/prd/`, the architecture note at `docs/prd/FEATURE-SLUG-architecture.md`, and the issues in `docs/issues/` — this is the architecture review gate. When you're satisfied with the design, run `/feature-build` to start the build phase.
+> The design phase is complete. Please review the PRD at `docs/prd/`, the architecture note at `docs/prd/FEATURE-SLUG-architecture.md`, and the issues in `docs/issues/` — this is the architecture review gate. When you're satisfied with the design, invoke the `feature-build` skill to start the build phase.
 
 Do not spawn any coding agents. Your job ends here.
